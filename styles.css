@@ -1443,6 +1443,14 @@ html, body {
 .footer-heart {
   color: var(--rosebud-main);
 }
+.footer-credit {
+  margin-top: 8px;
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  letter-spacing: 0.8px;
+  color: var(--text-muted);
+  opacity: 0.78;
+}
 
 /* TOAST NOTIFICATION */
 .toast-msg {
